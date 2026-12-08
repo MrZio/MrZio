@@ -16,12 +16,13 @@
 ### ✦ Featured Projects
 - **[Procedural Planet](https://github.com/MrZio/Procedural-planets)** — Procedural planetary terrain generation using coherent noise in Unity.  
   `C#` `Unity` `Shaders`
+- **[Graffiti VR](https://github.com/MrZio/Graffiti-VR)** — VR graffiti sandbox for Meta Quest: spray, marker, roller and eraser painting on GPU render textures, with teleport and two-hand grab & scale.  
+  `Unity` `C#` `URP` `XR Interaction Toolkit` `Meta Quest`
 - **[Scalable Rendering Project](https://github.com/MrZio/Scalable-Rendering-Project)** — Implementation and optimization of scalable rendering techniques.  
   `C++` `OpenGL` `GLSL`
 - **[Thesis XR Medical App](https://github.com/MrZio/Magic-Leap-2-XR-Application-/tree/main)** — Real-time spatial tracking and interactive XR application tailored for Magic Leap 2.  
   `Unity` `C#` `OpenXR` `Magic Leap 2`
-- **[Graffiti VR](https://github.com/MrZio/Graffiti-VR)** — VR graffiti sandbox for Meta Quest: spray, marker, roller and eraser painting on GPU render textures, with teleport and two-hand grab & scale.  
-  `Unity` `C#` `URP` `XR Interaction Toolkit` `Meta Quest`
+
 
 ---
 
